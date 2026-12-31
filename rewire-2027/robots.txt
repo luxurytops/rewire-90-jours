@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /rewire-90-jours/rewire-2027/

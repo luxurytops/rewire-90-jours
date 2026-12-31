@@ -1,0 +1,4 @@
+# REWIRE YOUR MIND · 2027
+Ouvrir index.html. Le sélecteur de langue mémorise le choix localement. Les sous-titres se règlent dans le lecteur. Configurer les messages et la rencontre dans config.js. Les 13 et 20 janvier restent inactifs. Vérifier les dates du film et des métadonnées avant tout changement.
+Les trois témoignages sont autorisés. Retirer un identifiant de authorizedTestimonials masque sa carte à l’écran. En cas de retrait de consentement, supprimer aussi le contenu correspondant dans le HTML et les médias avant de créer une nouvelle archive.
+Déploiement prévu dans rewire-90-jours/rewire-2027/ uniquement. Conserver .nojekyll et les licences. Aucun pixel externe.
